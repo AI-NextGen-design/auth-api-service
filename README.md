@@ -4,6 +4,12 @@ A production-ready backend authentication system built using Spring Boot, implem
 
 ---
 
+## 👨‍💻 Author
+
+**Avishek Kumar Jha**  
+🔗 GitHub: https://github.com/AI-NextGen-design
+📧 Email: avishek.av.jha@gmail.com
+
 ##  Features
 
 - ✅ User Registration (Create User)
